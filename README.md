@@ -38,7 +38,7 @@ A practical demonstration of screen navigation and routing paradigms in Flutter 
 
 ---
 
-##  Cara Menjalankan
+##  Run the Project
 
 ```bash
 flutter pub get
